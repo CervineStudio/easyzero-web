@@ -35,13 +35,13 @@
   <div class="policy-header">
     <div class="breadcrumb"><a href="index.html">EasyZero</a> / Privacy Policy</div>
     <h1>Privacy Policy</h1>
-    <p class="effective">Effective date: <span>May 4, 2025</span> &nbsp;&middot;&nbsp; Last updated: <span>May 4, 2025</span></p>
+    <p class="effective">Effective date: <span>May 4, 2026</span> &nbsp;&middot;&nbsp; Last updated: <span>May 6, 2026</span></p>
   </div>
 
   <div class="doc">
 
     <div class="highlight-box">
-      <p><strong>Short version:</strong> EasyZero processes all images on your device. We do not collect, upload, or share your photos or personal data. An internet connection is not required to use the app.</p>
+      <p><strong>Short version:</strong> EasyZero processes all images on your device. If you choose to contribute images to improve bullet-hole detection, only the stripped, anonymized image is uploaded — no metadata, no account, no way to identify you. Contribution is always opt-in. An internet connection is not required to use the app.</p>
     </div>
 
     <h2>1. Who We Are</h2>
@@ -50,13 +50,18 @@
 
     <h2>2. Information We Collect</h2>
 
-    <p><strong>We do not collect personal information.</strong> The App does not require an account, does not transmit your photos to any server, and does not contact our servers during normal use.</p>
-
-    <p>The following data stays entirely on your device:</p>
+    <p>The App does not require an account and collects no personal information during normal use. The following data stays entirely on your device:</p>
     <ul>
-      <li><strong>Target photos</strong> — Images you capture with the camera or select from your photo library are processed locally using on-device machine learning. They are never uploaded.</li>
-      <li><strong>Analysis history</strong> — Past analyses (group statistics, scope correction results, reference line data) are stored in local app storage on your device only.</li>
+      <li><strong>Target photos</strong> — Images you capture or import are processed locally using on-device machine learning.</li>
+      <li><strong>Analysis history</strong> — Group statistics, scope correction results, and reference line data are stored in local app storage only.</li>
       <li><strong>App preferences</strong> — Settings such as your preferred correction unit (MOA, MIL, clicks) are stored locally.</li>
+    </ul>
+
+    <p><strong>Optional: image contribution for model improvement.</strong> After completing an analysis, you may be offered the option to share your target image with Cervine Studios to help improve the bullet-hole detection model. This is entirely opt-in — the App functions fully without it. If you choose to contribute:</p>
+    <ul>
+      <li>The image is stripped of all metadata (EXIF data including GPS location, device model, timestamp, and any other embedded information) before upload.</li>
+      <li>No identifier — not your name, device ID, IP address, or any other value — is transmitted alongside or associated with the image.</li>
+      <li>Contributed images are used solely for training and evaluating the detection model. They are not sold or shared with third parties.</li>
     </ul>
 
     <p><strong>This website</strong> is a static page. It does not use cookies, tracking scripts, or analytics.</p>
@@ -71,24 +76,27 @@
     <p>You can revoke these permissions at any time in your device's Settings. Revoking camera access does not affect your ability to analyze photos already on your device.</p>
 
     <h2>4. How We Use Information</h2>
-    <p>Because we do not collect information, there is nothing to use, sell, or share. All processing occurs locally:</p>
+    <p>All core App functionality runs entirely on-device:</p>
     <ul>
-      <li>Bullet-hole detection runs via an on-device TensorFlow Lite model — no image data leaves your device.</li>
+      <li>Bullet-hole detection runs via an on-device TensorFlow Lite model.</li>
       <li>Scope correction calculations are computed on-device using your scale reference and aim-point inputs.</li>
     </ul>
+    <p>Anonymized images contributed through the optional sharing feature are used exclusively to train and evaluate the bullet-hole detection model. They are never used for advertising, profiling, or any purpose other than improving detection accuracy.</p>
 
     <h2>5. Data Sharing and Third Parties</h2>
-    <p>We do not share your data with any third party because we do not receive your data.</p>
+    <p>We do not sell data. We do not share data with advertisers or data brokers.</p>
+    <p>Anonymized contributed images are stored on servers operated by Cervine Studios and may be used by contractors working under confidentiality obligations solely for model training purposes.</p>
     <p>The App is distributed through the Apple App Store and Google Play Store. Apple and Google may collect usage diagnostics or crash reports subject to their own privacy policies, which are independent of this policy.</p>
 
     <h2>6. Data Retention and Deletion</h2>
-    <p>All data is stored on your device only. You can delete all stored analyses and preferences by uninstalling the App. Individual analysis sessions can be deleted from within the App's history screen.</p>
+    <p>Data stored on your device (history, preferences) can be deleted by uninstalling the App. Individual sessions can be deleted from the history screen.</p>
+    <p>Anonymized images you voluntarily contribute are retained for as long as they are useful for model training. Because contributed images contain no identifier, we have no way to locate or delete a specific image after it has been submitted. If you do not want an image to be used for training, do not contribute it — decline the prompt at the time it appears.</p>
 
     <h2>7. Children's Privacy</h2>
-    <p>EasyZero is not directed at children under the age of 13. We do not knowingly collect any personal information from children. Because the App collects no personal information from any user, no special handling for children is required beyond this notice.</p>
+    <p>EasyZero is not directed at children under the age of 13. We do not knowingly collect any personal information from children. The optional image-contribution feature does not collect any personal information, but we do not knowingly accept contributed images from users under 13.</p>
 
     <h2>8. Security</h2>
-    <p>Because no data is transmitted to or stored by our servers, the primary security considerations are those of your device's own security model (iOS Keychain, Android Keystore, OS-level file protection). We follow Apple and Google platform security best practices for local data storage.</p>
+    <p>On-device data is protected by your device's security model (iOS Keychain, Android Keystore, OS-level file protection). Contributed images are transmitted over encrypted HTTPS connections and stored on secured servers. Because contributed images are stripped of all identifying metadata prior to upload, a breach of our image store would not expose personal information.</p>
 
     <h2>9. Changes to This Policy</h2>
     <p>If we update this policy, we will revise the "Last updated" date above. For material changes, we will provide additional notice within the App or on this page. Continued use of the App after any change constitutes acceptance of the updated policy.</p>
