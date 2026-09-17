@@ -205,10 +205,17 @@ nav {
 
 .screenshot-row img {
   width: 200px;
-  border-radius: 14px;
-  border: 1px solid var(--border);
+  border-radius: 0;
   box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4);
   display: block;
+}
+
+.screenshot-row img:first-child {
+  border-radius: 14px 0 0 14px;
+}
+
+.screenshot-row img:last-child {
+  border-radius: 0 14px 14px 0;
 }
 
 /* ── Link cards ── */
