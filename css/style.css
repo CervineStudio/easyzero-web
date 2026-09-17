@@ -177,6 +177,23 @@ nav {
 
 .beta-note strong { color: var(--text-muted); }
 
+/* ── Screenshots ── */
+.screenshot-row {
+  display: flex;
+  gap: 1.25rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.screenshot-row img {
+  width: 200px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.4);
+  display: block;
+}
+
 /* ── Link cards ── */
 .card-grid {
   display: grid;
@@ -343,4 +360,5 @@ footer a:hover { color: var(--text-muted); text-decoration: none; }
   .hero { padding: 3rem 1.25rem 2rem; }
   .hero h1 { font-size: 1.75rem; }
   .contact-strip { flex-direction: column; align-items: flex-start; }
+  .screenshot-row img { width: 130px; }
 }
