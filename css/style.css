@@ -236,12 +236,13 @@ nav {
   display: inline-block;
   font-family: var(--font-mono);
   font-size: 0.65rem;
+  line-height: 1;
   color: var(--accent-amber);
   letter-spacing: 0.08em;
   text-transform: uppercase;
   border: 1px solid var(--accent-amber);
   border-radius: 4px;
-  padding: 0.2rem 0.5rem;
+  padding: 0.35rem 0.5rem 0.25rem;
 }
 
 .screenshot-item h3 {
