@@ -1,0 +1,40 @@
+name: Deploy to Cloudflare Pages
+
+# Publishes the site to the existing Cloudflare Pages project `easyzero-web`
+# (cervinestudio.com, easyzero.app). That project was created by direct upload and
+# can't be switched to Cloudflare's Git integration, so this workflow does the upload.
+# Only pushes to main deploy production. Pull requests, including from forks, never run it.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  deployments: write
+
+concurrency:
+  group: cloudflare-pages-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      # Upload the same files a local `wrangler pages deploy .` would, minus repo
+      # plumbing (.git, .github) so the workflow file isn't served from the site.
+      - name: Stage site files
+        run: |
+          mkdir -p "$RUNNER_TEMP/site"
+          rsync -a --exclude '.git' --exclude '.github' ./ "$RUNNER_TEMP/site/"
+          find "$RUNNER_TEMP/site" -type f | sort
+
+      - name: Deploy
+        uses: cloudflare/wrangler-action@v4
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy ${{ runner.temp }}/site --project-name=easyzero-web --branch=main --commit-hash=${{ github.sha }}
+          gitHubToken: ${{ secrets.GITHUB_TOKEN }}
