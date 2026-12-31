@@ -36,13 +36,13 @@
   <div class="policy-header">
     <div class="breadcrumb"><a href="index.html">EasyZero</a> / Privacy Policy</div>
     <h1>Privacy Policy</h1>
-    <p class="effective">Effective date: <span>May 4, 2026</span> &nbsp;&middot;&nbsp; Last updated: <span>December 27, 2026</span></p>
+    <p class="effective">Effective date: <span>May 4, 2026</span> &nbsp;&middot;&nbsp; Last updated: <span>December 31, 2026</span></p>
   </div>
 
   <div class="doc">
 
     <div class="highlight-box">
-      <p><strong>Short version:</strong> EasyZero analyzes your photos on your device and works without an internet connection. A target photo is uploaded only if you choose to share it to improve hit detection. Shared photos are deleted after 24 months. The app also sends crash and performance reports and checks for EasyZero Pro purchases. Neither includes your photos.</p>
+      <p><strong>Short version:</strong> EasyZero analyzes your photos on your device and works without an internet connection. A target photo is uploaded only if you choose to share it to improve hit detection. Shared photos are deleted after 24 months. The app also sends crash and performance reports and app usage, and checks for EasyZero Pro purchases. None of these include your photos. You can turn off app usage.</p>
     </div>
 
     <h2>1. Who We Are</h2>
@@ -66,6 +66,16 @@
       <li>Your IP address, which Sentry receives when the report is sent</li>
     </ul>
     <p>Reports do not include your photos or screenshots of the App.</p>
+
+    <p><strong>App usage.</strong> To learn which steps people use and where they get stuck, the App sends usage events to our service provider, PostHog. You can turn this off at any time: tap the info button on the App's home screen and turn off "Share app usage". Usage events can include:</p>
+    <ul>
+      <li>When the App is installed, updated, opened, or closed</li>
+      <li>Which steps you reach, and choices such as whether you straighten a tilted photo, share your results, or save a target</li>
+      <li>How many aim points and hits a finished target has, and how many hits you added, moved, deleted, or left out</li>
+      <li>Operating system version, App version, and screen size</li>
+      <li>A random ID created for the App on your device, which is not linked to your name or email address</li>
+    </ul>
+    <p>Usage events do not include your photos, titles, notes, or recordings of your screen. PostHog receives your IP address when an event is sent, but we have set it not to store the address or use it to work out your location.</p>
 
     <p><strong>Shared target photos (optional).</strong> The first time you finish an analysis, the App asks if you want to share the target photo to help improve hit detection. If you say no, no photo is uploaded. If you agree, the App uploads that target photo and the photo from each analysis you finish afterward, along with the position and size of each hit mark (including marks you hide or leave out of the group, and whether you added or moved it), caliber, shooting distance if you entered one, App version, hit detection model version, and a device check that confirms the upload came from a genuine copy of the App. Location and other photo metadata are removed before upload. Anything visible in the photo, such as writing on the target, stays in it. If you have no connection, the App sends the photo later, unless you delete the target or turn sharing off first.</p>
 
@@ -94,17 +104,19 @@
       <li>Hit detection runs via an on-device TensorFlow Lite model.</li>
       <li>Scope correction calculations are computed on-device using your scale reference and aim-point inputs.</li>
     </ul>
-    <p>We use crash and performance reports to find and fix problems in the App. We use shared target photos to improve hit detection. We use purchase information to turn on EasyZero Pro, restore purchases, and see how many people buy it.</p>
+    <p>We use crash and performance reports to find and fix problems in the App. We use app usage to decide what to improve in the App. We use shared target photos to improve hit detection. We use purchase information to turn on EasyZero Pro, restore purchases, and see how many people buy it.</p>
 
     <h2>5. Data Sharing and Third Parties</h2>
     <p>We do not sell data. We do not share data with advertisers or data brokers. Our servers receive target photos, with the details described above, only from people who choose to share them.</p>
     <p>We use <a href="https://sentry.io/privacy/">Sentry</a> (Functional Software, Inc.) to receive and store crash and performance reports on our behalf, in the United States.</p>
+    <p>We use <a href="https://posthog.com/privacy">PostHog</a> (PostHog, Inc.) to receive and store app usage on our behalf, in the United States.</p>
     <p>We use <a href="https://www.revenuecat.com/privacy">RevenueCat</a> (RevenueCat, Inc.) to check and record EasyZero Pro purchases on our behalf, in the United States.</p>
     <p>The App is distributed through the Apple App Store and Google Play Store. Apple and Google may collect usage diagnostics or crash reports subject to their own privacy policies, which are independent of this policy.</p>
 
     <h2>6. Data Retention and Deletion</h2>
     <p>Data stored on your device (history, preferences) can be deleted by uninstalling the App. Individual sessions can be deleted from the history screen.</p>
     <p>Sentry deletes crash and performance reports automatically after no more than 90 days.</p>
+    <p>PostHog keeps usage events for up to one year. Turning off "Share app usage" stops new events but does not remove earlier ones.</p>
     <p>We delete shared target photos, with the marked hit positions and shooting details, within a few days after 24 months from when you first share them. A detection model already trained on them is not changed. You can stop sharing at any time. In App version 1.1.0 or later, tap the info button on the App's home screen and turn off "Share target photos". Photos you already shared are not removed when you do this, but are still deleted after 24 months.</p>
     <p>We do not store your name or an account with a shared photo, so we cannot look up photos by person. To ask us to delete one sooner, email us the photo and the date you shared it. We will delete it if we can identify it.</p>
     <p>Purchase records are kept while they are needed to provide and restore EasyZero Pro. To ask us to delete yours, email us the order number from your store receipt. Apple and Google keep their own records of your purchase.</p>
@@ -113,7 +125,7 @@
     <p>EasyZero is not directed at children under the age of 13. We do not knowingly collect any personal information from children.</p>
 
     <h2>8. Security</h2>
-    <p>Crash reports and shared photos are encrypted in transit. On-device data is protected by your device's security model (iOS Keychain, Android Keystore, OS-level file protection).</p>
+    <p>Crash reports, app usage, and shared photos are encrypted in transit. On-device data is protected by your device's security model (iOS Keychain, Android Keystore, OS-level file protection).</p>
 
     <h2>9. Changes to This Policy</h2>
     <p>If we update this policy, we will revise the "Last updated" date above. For material changes, we will provide additional notice within the App or on this page. Continued use of the App after any change constitutes acceptance of the updated policy.</p>
