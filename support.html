@@ -6,7 +6,7 @@
   <title>Support — EasyZero</title>
   <meta name="description" content="EasyZero support — contact the Cervine Studios team with questions or feedback.">
   <link rel="icon" type="image/png" href="assets/favicon.png">
-  <link rel="stylesheet" href="css/style.css?v=20261225170000">
+  <link rel="stylesheet" href="css/style.css?v=20270101153000">
 </head>
 <body>
 
@@ -42,13 +42,23 @@
   <div class="doc">
 
     <h2>Get the App</h2>
-    <p>EasyZero is currently in <strong>public beta</strong>. iOS testers can join instantly via TestFlight. On Android, first <a href="https://groups.google.com/g/easyzero-testers" target="_blank" rel="noopener">join the tester group</a> with your Google account, then <a href="https://play.google.com/apps/testing/com.cervineStudio.easyzero" target="_blank" rel="noopener">opt in on Google Play</a> — it can take a few minutes after joining before the opt-in link works.</p>
+    <p>EasyZero is in <strong>public beta</strong>, free to join.</p>
     <!-- TODO: once both apps are GA, swap the buttons below for the official App Store / Google Play badge images -->
-    <div class="cta-cell cta-cell-left">
-      <div class="cta-row" style="justify-content: flex-start;">
-        <a class="btn btn-primary" href="https://testflight.apple.com/join/sGvc1D6P" target="_blank" rel="noopener">Join the iOS Beta on TestFlight</a>
-        <a class="btn btn-secondary" href="https://groups.google.com/g/easyzero-testers" target="_blank" rel="noopener">Join the Android Beta</a>
-      </div>
+    <div class="signup signup-left">
+      <section class="signup-card">
+        <h3>iPhone</h3>
+        <p>Opens in Apple's free TestFlight app.</p>
+        <a class="btn btn-primary" href="https://testflight.apple.com/join/sGvc1D6P" target="_blank" rel="noopener">Get the iPhone beta</a>
+      </section>
+      <section class="signup-card">
+        <h3>Android</h3>
+        <p>Use the same Google account for both steps.</p>
+        <ol class="signup-steps">
+          <li><a class="btn btn-primary" href="https://groups.google.com/g/easyzero-testers" target="_blank" rel="noopener">Join the tester group</a></li>
+          <li><a class="btn btn-primary" href="https://play.google.com/apps/testing/com.cervineStudio.easyzero" target="_blank" rel="noopener">Get it on Google Play</a></li>
+        </ol>
+        <p class="signup-hint">If step 2 says the app isn't available, wait a few minutes after joining and try again.</p>
+      </section>
     </div>
 
     <h2>Contact Us</h2>
@@ -60,8 +70,8 @@
     <p><strong>Why does the app need camera access?</strong><br>
     Camera access is used only to capture target photos directly within the app. You can also analyze photos from your library without granting camera access. Photos are analyzed on your device and are uploaded only if you choose to share them to help improve hit detection.</p>
 
-    <p><strong>Why does the app need photo library access?</strong><br>
-    Read access lets you select existing target photos for analysis. Write access lets you save annotated images to your library. Both are optional and can be enabled or disabled in your device Settings at any time.</p>
+    <p><strong>Does the app need access to my photo library?</strong><br>
+    It doesn't. EasyZero opens your phone's own photo picker and sees only the photo you pick, not the rest of your library.</p>
 
     <p><strong>How accurate are the scope corrections?</strong><br>
     Accuracy depends on how precisely you draw the reference line, place the aim-point crosshair, and select hits. Use a known distance for your reference (e.g., across a 1-inch grid square) and verify any correction at the range before relying on it.</p>
